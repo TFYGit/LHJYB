@@ -1,0 +1,10 @@
+<view class="page-wrap">
+  <view class="header"><text class="title">龙虎榜</text><text class="date">{{reportDate}}</text></view>
+  <view class="summary card"><view><text class="summary-number">{{total}}</text><text>条上榜记录</text></view><text class="muted">东方财富 · {{source}}</text></view>
+  <view wx:if="{{loading}}" class="loading">正在获取全部数据…</view>
+  <view class="guide">选择一个上榜原因，查看对应股票</view>
+  <view wx:for="{{groups}}" wx:key="reason" class="group-card card" bindtap="openGroup" data-reason="{{item.reason}}">
+    <view class="group-main"><text class="group-title">{{item.reason}}</text><text class="group-stocks">{{item.stocks}}</text></view>
+    <view class="group-side"><text class="group-count">{{item.count}}</text><text>只股票</text><text class="arrow">›</text></view>
+  </view>
+</view>

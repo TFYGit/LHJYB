@@ -1,0 +1,27 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/rank/rank",
+    "pages/rank/stocks/stocks",
+    "pages/bulk/bulk"
+  ],
+  "window": {
+    "navigationBarTitleText": "每日市场数据",
+    "navigationBarBackgroundColor": "#0f172a",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f4f7fb",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#94a3b8",
+    "selectedColor": "#2563eb",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "首页" },
+      { "pagePath": "pages/rank/rank", "text": "龙虎榜" },
+      { "pagePath": "pages/bulk/bulk", "text": "大宗交易" }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

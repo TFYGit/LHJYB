@@ -1,0 +1,19 @@
+<view class="page-wrap">
+  <view class="hero">
+    <text class="hero-eyebrow">MARKET DAILY</text>
+    <text class="hero-title">每日市场数据</text>
+    <text class="hero-date">数据日期 · {{reportDate}} · {{source}}</text>
+  </view>
+
+  <view class="notice">数据仅供信息参考，不构成任何投资建议</view>
+
+  <view class="entry-card rank-card" bindtap="goRank">
+    <view><text class="tag">TOP LIST · {{source}}</text><view class="entry-title">龙虎榜</view><view class="entry-desc">查看异动个股、上榜原因和买卖净额</view></view>
+    <view class="entry-side"><text class="entry-number">{{rankCount}}</text><text>条真实记录</text><text class="arrow">›</text></view>
+  </view>
+
+  <view class="entry-card bulk-card" bindtap="goBulk">
+    <view><text class="tag">BLOCK TRADE · {{source}}</text><view class="entry-title">大宗交易</view><view class="entry-desc">查看成交价格、折溢价和成交金额</view></view>
+    <view class="entry-side"><text class="entry-number">{{bulkCount}}</text><text>笔真实成交</text><text class="arrow">›</text></view>
+  </view>
+</view>

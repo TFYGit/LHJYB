@@ -1,0 +1,12 @@
+<view class="page-wrap">
+  <view class="header"><text class="title">大宗交易</text><text class="date">{{reportDate}}</text></view>
+  <view class="search"><text>⌕</text><input placeholder="搜索股票代码或名称" bindinput="onSearch" value="{{keyword}}" /></view>
+  <view class="summary card"><view><text class="summary-number">{{list.length}}</text><text>笔成交</text></view><text class="muted">东方财富 · {{source}}</text></view>
+  <view wx:if="{{loading}}" class="loading">正在获取全部数据…</view>
+  <view wx:for="{{list}}" wx:key="code" class="trade-card card">
+    <view class="stock-top"><view><text class="stock-name">{{item.name}}</text><text class="stock-code">{{item.code}}</text></view><view class="amount">{{item.amount}}</view></view>
+    <view class="trade-grid"><view><text>成交价</text><text class="trade-value">{{item.price}}</text></view><view><text>折溢价率</text><text class="trade-value {{item.premium[0] === '-' ? 'down' : 'up'}}">{{item.premium}}</text></view><view><text>成交量</text><text class="trade-value">{{item.volume}}</text></view></view>
+    <view class="party"><text>买方：{{item.buyer}}</text><text>卖方：{{item.seller}}</text></view>
+  </view>
+  <view wx:if="{{!list.length}}" class="empty">未找到相关股票</view>
+</view>

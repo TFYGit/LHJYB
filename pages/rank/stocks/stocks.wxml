@@ -1,0 +1,9 @@
+<view class="page-wrap">
+  <view class="reason-head"><text class="reason-label">上榜原因</text><text class="reason-title">{{reason}}</text><text class="reason-date">数据日期 · {{reportDate}}</text></view>
+  <view class="search"><text>⌕</text><input placeholder="搜索股票代码或名称" bindinput="onSearch" value="{{keyword}}" /></view>
+  <view wx:for="{{list}}" wx:key="code" class="stock-card card">
+    <view class="stock-top"><view><text class="stock-name">{{item.name}}</text><text class="stock-code">{{item.code}}</text></view><view class="price"><text>{{item.close}}</text><text class="{{item.change[0] === '-' ? 'down' : 'up'}}">{{item.change}}</text></view></view>
+    <view class="metrics"><view><text>买入额</text><text class="metric-value">{{item.buy}}</text></view><view><text>卖出额</text><text class="metric-value">{{item.sell}}</text></view><view><text>净额</text><text class="metric-value {{item.net[0] === '-' ? 'down' : 'up'}}">{{item.net}}</text></view></view>
+  </view>
+  <view wx:if="{{!list.length}}" class="empty">未找到相关股票</view>
+</view>

@@ -1,0 +1,6 @@
+.hero { background: linear-gradient(135deg, #101c37, #2563eb); border-radius: 24rpx; color: #fff; padding: 50rpx 40rpx; margin-bottom: 20rpx; }
+.hero text { display: block; }.hero-eyebrow { font-size: 20rpx; letter-spacing: 3rpx; opacity: .68; }.hero-title { font-size: 48rpx; font-weight: 700; margin: 14rpx 0; }.hero-date { font-size: 24rpx; opacity: .8; }
+.notice { padding: 16rpx 20rpx; color: #7b8495; font-size: 23rpx; }
+.entry-card { min-height: 190rpx; border-radius: 22rpx; padding: 32rpx; box-sizing: border-box; margin: 20rpx 0; display: flex; justify-content: space-between; color: #fff; }
+.rank-card { background: linear-gradient(135deg, #ef6b5b, #e24154); }.bulk-card { background: linear-gradient(135deg, #157f76, #21a883); }
+.tag { font-size: 19rpx; letter-spacing: 2rpx; opacity: .68; }.entry-title { font-size: 38rpx; font-weight: 700; margin: 12rpx 0; }.entry-desc { font-size: 23rpx; opacity: .86; }.entry-side { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; font-size: 21rpx; opacity: .88; }.entry-number { font-size: 42rpx; font-weight: 700; }.arrow { font-size: 42rpx; line-height: 34rpx; }
